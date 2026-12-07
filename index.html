@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sanjukta Aparna Venkatachalam — Embedded Systems Engineer</title>
-<meta name="description" content="Embedded Systems Engineer — ARM Cortex-M firmware, FreeRTOS, register-level drivers and hardware debugging. MSc Embedded Systems, University of Leeds.">
+<title>Sanjukta Aparna Venkatachalam — Embedded Software &amp; Automotive Cybersecurity Engineer</title>
+<meta name="description" content="Embedded software engineer working in automotive cybersecurity (V2X) — ARM Cortex-M firmware, FreeRTOS, register-level drivers and a fail-safe bootloader. MSc Embedded Systems (Distinction), University of Leeds.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#F3EEE3; --surface:#FBF8F1; --surface2:#EEE7D9; --border:#E1D9C8; --border2:#D2C8B3;
   --ink:#2C2820; --muted:#6C6558; --faint:#978E7D;
   --ch1:#0E7A69; --ch1-d:#0a5b4e; --ch2:#B67A15;
   --ch1-bg:rgba(14,122,105,.09); --ch2-bg:rgba(182,122,21,.10);
-  --disp:'Space Grotesk',sans-serif; --body:'Inter',sans-serif; --mono:'JetBrains Mono',monospace;
+  --disp:'IBM Plex Sans',sans-serif; --body:'IBM Plex Sans',sans-serif; --mono:'IBM Plex Mono',monospace;
   --maxw:1080px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -28,7 +28,7 @@ a{color:inherit;text-decoration:none}
 .mono{font-family:var(--mono)}
 nav{position:sticky;top:0;z-index:50;-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);background:rgba(243,238,227,.8);border-bottom:1px solid var(--border)}
 .nav-in{max-width:var(--maxw);margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font-family:var(--mono);font-weight:700;letter-spacing:.06em;font-size:15px;display:flex;align-items:center;gap:9px;color:var(--ink)}
+.brand{font-family:var(--mono);font-weight:500;letter-spacing:.06em;font-size:15px;display:flex;align-items:center;gap:9px;color:var(--ink)}
 .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--ch1)}
 .nav-links{display:flex;gap:26px;align-items:center}
 .nav-links a{font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.03em;transition:color .2s}
@@ -40,7 +40,7 @@ nav{position:sticky;top:0;z-index:50;-webkit-backdrop-filter:blur(9px);backdrop-
 .hero{position:relative;padding:74px 0 60px;overflow:hidden}
 .eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.16em;color:var(--ch1);text-transform:uppercase;margin-bottom:22px;display:flex;align-items:center;gap:12px}
 .eyebrow::before{content:"";width:34px;height:1px;background:var(--ch1);display:inline-block}
-h1.name{font-family:var(--disp);font-weight:600;font-size:clamp(38px,7vw,68px);line-height:1.02;letter-spacing:-.02em}
+h1.name{font-family:var(--disp);font-weight:600;font-size:clamp(30px,5vw,48px);line-height:1.1;letter-spacing:-.015em}
 .title-line{font-family:var(--mono);font-size:clamp(13px,2.1vw,16px);color:var(--muted);margin-top:20px}
 .title-line b{color:var(--ch2);font-weight:500}
 .lede{max-width:640px;margin-top:26px;font-size:17px;color:#4a463d}
@@ -48,7 +48,7 @@ h1.name{font-family:var(--disp);font-weight:600;font-size:clamp(38px,7vw,68px);l
 .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 .btn{font-family:var(--mono);font-size:13px;padding:12px 20px;border-radius:8px;border:1px solid var(--border2);color:var(--ink);display:inline-flex;align-items:center;gap:9px;transition:all .2s;background:var(--surface);cursor:pointer}
 .btn:hover{border-color:var(--ch1);color:var(--ch1);transform:translateY(-2px)}
-.btn.primary{background:var(--ch1);color:#fff;border-color:var(--ch1);font-weight:700}
+.btn.primary{background:var(--ch1);color:#fff;border-color:var(--ch1);font-weight:500}
 .btn.primary:hover{background:var(--ch1-d);color:#fff;box-shadow:0 8px 22px rgba(14,122,105,.22)}
 .badge-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .chip{font-family:var(--mono);font-size:11.5px;padding:6px 12px;border-radius:100px;border:1px solid var(--border2);color:var(--muted);background:var(--surface)}
@@ -66,7 +66,7 @@ h1.name{font-family:var(--disp);font-weight:600;font-size:clamp(38px,7vw,68px);l
 section{padding:72px 0;position:relative}
 .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:36px}
 .sec-addr{font-family:var(--mono);font-size:13px;color:var(--ch1);letter-spacing:.05em}
-h2{font-family:var(--disp);font-weight:600;font-size:clamp(24px,3.6vw,34px);letter-spacing:-.01em}
+h2{font-family:var(--disp);font-weight:500;font-size:clamp(24px,3.6vw,34px);letter-spacing:-.01em}
 .sec-rule{flex:1;height:1px;background:var(--border2);align-self:center}
 .about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
 .about-grid p{color:#4a463d;font-size:16.5px;margin-bottom:16px}
@@ -82,7 +82,7 @@ h2{font-family:var(--disp);font-weight:600;font-size:clamp(24px,3.6vw,34px);lett
 .skill-card:hover{border-color:var(--ch1)}
 .skill-card h3{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ch1);margin-bottom:14px;font-weight:500}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
-.tag{font-family:var(--mono);font-size:12px;padding:5px 10px;border-radius:6px;background:var(--surface2);border:1px solid var(--border);color:#524c40}
+.tag{font-family:var(--body);font-size:13px;padding:5px 10px;border-radius:6px;background:var(--surface2);border:1px solid var(--border);color:#524c40}
 @media(max-width:760px){.skills{grid-template-columns:1fr}}
 .projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .proj{border:1px solid var(--border2);border-left:3px solid var(--ch1);border-radius:12px;background:var(--surface);padding:24px 24px 20px;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;text-align:left;width:100%;font-family:inherit;color:inherit;display:flex;flex-direction:column}
@@ -95,7 +95,7 @@ h2{font-family:var(--disp);font-weight:600;font-size:clamp(24px,3.6vw,34px);lett
 .proj .more-link{margin-top:16px;font-family:var(--mono);font-size:12px;color:var(--ch1);display:inline-flex;align-items:center;gap:6px}
 .proj.amber .more-link{color:var(--ch2)}
 .proj .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.pill{font-family:var(--mono);font-size:10.5px;padding:3px 8px;border-radius:5px;background:var(--surface2);border:1px solid var(--border);color:var(--faint)}
+.pill{font-family:var(--body);font-size:11.5px;padding:3px 8px;border-radius:5px;background:var(--surface2);border:1px solid var(--border);color:var(--faint)}
 @media(max-width:760px){.projects{grid-template-columns:1fr}}
 .more{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:16px}
 .more-card{border:1px solid var(--border2);border-radius:12px;background:var(--surface);padding:20px;transition:border-color .2s}
@@ -166,19 +166,19 @@ footer .mono{font-size:12px;color:var(--faint);letter-spacing:.04em}
 </div></nav>
 <div id="top"></div>
 <header class="hero"><div class="wrap">
-  <div class="eyebrow reveal">Embedded Systems Engineer · Leeds, UK</div>
+  <div class="eyebrow reveal">Embedded Software Engineer · Automotive Cybersecurity · Leeds, UK</div>
   <h1 class="name reveal">Sanjukta Aparna<br>Venkatachalam</h1>
-  <div class="title-line reveal">ARM Cortex-M Firmware &nbsp;·&nbsp; FreeRTOS &nbsp;·&nbsp; <b>Register-Level Drivers</b> &nbsp;·&nbsp; Hardware Debug</div>
-  <p class="lede reveal">I take embedded systems from <strong>datasheet to working board</strong> — bare-metal drivers written straight from the reference manual, a custom UART bootloader, and a <strong>LoRa fault-detection network</strong> built end to end — with supporting depth in Verilog/FPGA and Cortex-A9 NEON DSP.</p>
+  <div class="title-line reveal">Embedded C &nbsp;·&nbsp; ARM Cortex-M &nbsp;·&nbsp; FreeRTOS &nbsp;·&nbsp; <b>V2X Security</b></div>
+  <p class="lede reveal">I work where <strong>firmware meets Automotive Cybersecurity</strong> — currently researching how to secure connected vehicles (V2X) at <strong>Secure Elements</strong>. Before that, I took embedded systems from datasheet to working board: bare-metal drivers written straight from the reference manual, a <strong>fail-safe UART bootloader</strong>, and a LoRa fault-detection network built end to end.</p>
   <div class="cta-row reveal">
     <a href="#projects" class="btn primary">View projects &rarr;</a>
-    <a href="Sanjukta_Venkatachalam_CV.pdf" class="btn" target="_blank">Download CV</a>
+    <a href="Sanjukta_Aparna_Venkatachalam.pdf" class="btn" target="_blank">Download CV</a>
     <a href="https://github.com/Sanjukta23" class="btn" target="_blank" rel="noopener">GitHub</a>
   </div>
   <div class="badge-row reveal">
-    <span class="chip">MSc Embedded Systems · Leeds</span>
-    <span class="chip">MSc Distinction (74%)</span>
-    <span class="chip live">Student visa → Graduate Route · no sponsorship needed</span>
+    <span class="chip live">Now: Automotive Cybersecurity Engineer · Secure Elements</span>
+    <span class="chip">MSc Embedded Systems · Leeds · Distinction (74%)</span>
+    <span class="chip">Student visa → Graduate Route · no sponsorship needed</span>
   </div>
   <div class="scope reveal" aria-hidden="true">
     <div class="scope-top"><span>LOGIC ANALYSER · 8-CH · 24 MS/s</span><div class="scope-legend"><span><i style="background:var(--ch1)"></i>CH1 · CLK</span><span><i style="background:var(--ch2)"></i>CH2 · MOSI</span></div></div>
@@ -194,17 +194,19 @@ footer .mono{font-size:12px;color:var(--faint);letter-spacing:.04em}
   <div class="sec-head reveal"><span class="sec-addr">0x01</span><h2>About</h2><span class="sec-rule"></span></div>
   <div class="about-grid">
     <div class="reveal">
-      <p>I'm an embedded systems engineer with an <strong>MSc from the University of Leeds</strong> (Distinction, 74%), most at home at the register level — writing bare-metal firmware, bringing up hardware, and chasing bugs down to the bit with a logic analyser and SWD.</p>
-      <p>My work spans a <strong>from-scratch STM32 driver library</strong> (no HAL), a <strong>custom UART bootloader</strong> with in-field update and failsafe recovery, and a distributed <strong>LoRa fault-detection network</strong> built for my MSc dissertation. I also work across Verilog/FPGA on a Cyclone V and Cortex-A9 NEON DSP.</p>
-      <p>I'm methodical and validation-first: I like to prove a design against requirements and against live signals before I trust it. Currently seeking graduate embedded / firmware / FPGA roles in the UK.</p>
+      <p>I'm an embedded software engineer working in <strong>Automotive Cybersecurity R&amp;D at Secure Elements</strong>, where I research V2X (vehicle-to-everything) communication security against the ETSI ITS, IEEE 1609.2 and 3GPP C-V2X standards — setting up NS-3 and SUMO simulations of V2X networks and attack scenarios, and working on PKI, certificates and post-quantum cryptography.</p>
+      <p>Underneath that is an <strong>MSc from the University of Leeds</strong> (Distinction, 74%) and a habit of working at the register level — writing bare-metal firmware, bringing up hardware, and chasing bugs down to the bit with a logic analyser and SWD.</p>
+      <p>My work spans a <strong>from-scratch STM32 driver library</strong> (no HAL), a <strong>custom UART bootloader</strong> with in-field update and failsafe recovery, and a distributed <strong>LoRa fault-detection network</strong> built for my MSc dissertation. I've also worked in Verilog on a Cyclone V FPGA and written bare-metal DSP in C on a Cortex-A9.</p>
+      <p>I'm methodical and validation-first: I like to prove a design against requirements and against live signals before I trust it. Open to embedded firmware and embedded / automotive security roles in the UK.</p>
     </div>
     <div class="facts reveal">
-      <div class="fact"><span class="k">Focus</span><span class="v">Bare-metal firmware</span></div>
+      <div class="fact"><span class="k">Now</span><span class="v hi">Automotive Cybersecurity Engineer</span></div>
+      <div class="fact"><span class="k">Focus</span><span class="v">Embedded firmware &amp; security</span></div>
       <div class="fact"><span class="k">Core MCU</span><span class="v">STM32 Cortex-M4F</span></div>
       <div class="fact"><span class="k">NESIA</span><span class="v hi">Top 20 of 800</span></div>
       <div class="fact"><span class="k">Degree</span><span class="v">MSc · Distinction</span></div>
       <div class="fact"><span class="k">Location</span><span class="v">Leeds, UK</span></div>
-      <div class="fact"><span class="k">Right to work</span><span class="v hi">Graduate Route (2 yrs)</span></div>
+      <div class="fact"><span class="k">Right to work</span><span class="v hi">Student visa → Graduate Route</span></div>
       <div class="fact"><span class="k">English</span><span class="v">IELTS 7.5</span></div>
     </div>
   </div>
@@ -213,12 +215,12 @@ footer .mono{font-size:12px;color:var(--faint);letter-spacing:.04em}
 <section id="skills"><div class="wrap">
   <div class="sec-head reveal"><span class="sec-addr">0x02</span><h2>Skills</h2><span class="sec-rule"></span></div>
   <div class="skills">
-    <div class="skill-card reveal"><h3>Embedded &amp; Architecture</h3><div class="tags"><span class="tag">ARM Cortex-M4F</span><span class="tag">exception model</span><span class="tag">NVIC</span><span class="tag">MSP/PSP</span><span class="tag">memory map</span><span class="tag">MPU</span><span class="tag">FreeRTOS</span><span class="tag">bare-metal</span><span class="tag">interrupts</span><span class="tag">timers</span><span class="tag">PWM</span><span class="tag">RTC</span><span class="tag">DMA</span><span class="tag">low-power</span></div></div>
-    <div class="skill-card reveal"><h3>Protocols</h3><div class="tags"><span class="tag">SPI</span><span class="tag">I²C</span><span class="tag">CAN</span><span class="tag">UART/USART</span><span class="tag">LoRa 868 MHz</span><span class="tag">Wi-Fi</span></div></div>
-    <div class="skill-card reveal"><h3>Languages</h3><div class="tags"><span class="tag">C</span><span class="tag">Embedded C</span><span class="tag">Python</span><span class="tag">Verilog RTL</span><span class="tag">ARM Assembly</span><span class="tag">MATLAB</span></div></div>
-    <div class="skill-card reveal"><h3>FPGA / RTL</h3><div class="tags"><span class="tag">Verilog RTL</span><span class="tag">Intel Cyclone V</span><span class="tag">Quartus Prime</span><span class="tag">ModelSim</span></div></div>
-    <div class="skill-card reveal"><h3>Debug &amp; Tools</h3><div class="tags"><span class="tag">Saleae logic analyser</span><span class="tag">oscilloscope</span><span class="tag">SWD/JTAG</span><span class="tag">SEGGER SystemView</span><span class="tag">ITM/SWV</span><span class="tag">Wireshark</span><span class="tag">GCC/ARM</span><span class="tag">linker scripts</span><span class="tag">CMSIS</span><span class="tag">STM32CubeIDE</span><span class="tag">Keil µVision</span><span class="tag">Git</span></div></div>
-    <div class="skill-card reveal"><h3>Hardware &amp; Practice</h3><div class="tags"><span class="tag">hardware bring-up</span><span class="tag">schematic reading</span><span class="tag">IMU/MPU6050</span><span class="tag">Kalman filtering</span><span class="tag">requirements-first validation</span><span class="tag">technical docs</span></div></div>
+    <div class="skill-card reveal"><h3>Languages &amp; Platforms</h3><div class="tags"><span class="tag">Embedded C</span><span class="tag">C</span><span class="tag">Python</span><span class="tag">ARM Assembly</span><span class="tag">Verilog RTL</span><span class="tag">MATLAB</span><span class="tag">STM32 (Cortex-M4F)</span><span class="tag">ESP32</span><span class="tag">Arduino</span><span class="tag">Cortex-A9 (DE1-SoC)</span></div></div>
+    <div class="skill-card reveal"><h3>Embedded Systems</h3><div class="tags"><span class="tag">Bare-metal firmware</span><span class="tag">FreeRTOS</span><span class="tag">Interrupts &amp; NVIC</span><span class="tag">Exception model</span><span class="tag">MSP/PSP</span><span class="tag">Memory map</span><span class="tag">MPU</span><span class="tag">DMA</span><span class="tag">Timers &amp; PWM</span><span class="tag">RTC</span><span class="tag">Low-power modes</span><span class="tag">Bootloaders</span></div></div>
+    <div class="skill-card reveal"><h3>Automotive Security</h3><div class="tags"><span class="tag">V2X (V2V, V2I)</span><span class="tag">ETSI ITS</span><span class="tag">IEEE 1609.2</span><span class="tag">3GPP C-V2X</span><span class="tag">PKI &amp; certificates</span><span class="tag">Cryptographic protocols</span><span class="tag">Post-quantum cryptography</span><span class="tag">NS-3</span><span class="tag">SUMO</span><span class="tag">Attack-scenario simulation</span><span class="tag">Network security</span></div></div>
+    <div class="skill-card reveal"><h3>Protocols &amp; Interfaces</h3><div class="tags"><span class="tag">SPI</span><span class="tag">I²C</span><span class="tag">CAN</span><span class="tag">UART/USART</span><span class="tag">LoRa 868 MHz</span><span class="tag">Wi-Fi</span><span class="tag">Bluetooth Low Energy</span></div></div>
+    <div class="skill-card reveal"><h3>Tools &amp; Debug</h3><div class="tags"><span class="tag">Saleae logic analyser</span><span class="tag">Oscilloscope</span><span class="tag">SWD/JTAG</span><span class="tag">GDB</span><span class="tag">SEGGER SystemView</span><span class="tag">ITM/SWV</span><span class="tag">Wireshark</span><span class="tag">GCC ARM</span><span class="tag">Make</span><span class="tag">Linker scripts</span><span class="tag">CMSIS</span><span class="tag">STM32CubeIDE</span><span class="tag">Keil µVision</span><span class="tag">Git/GitHub</span><span class="tag">Quartus Prime</span><span class="tag">ModelSim</span></div></div>
+    <div class="skill-card reveal"><h3>Engineering Practice &amp; Professional</h3><div class="tags"><span class="tag">Hardware bring-up</span><span class="tag">Schematic reading</span><span class="tag">Sensor fusion (IMU, Kalman)</span><span class="tag">Requirements-first validation</span><span class="tag">Technical documentation</span><span class="tag">Technical presentations</span><span class="tag">Client &amp; stakeholder engagement</span><span class="tag">Mentoring</span><span class="tag">Event leadership</span><span class="tag">Remote team collaboration</span></div></div>
   </div>
 </div></section>
 
@@ -256,8 +258,8 @@ footer .mono{font-size:12px;color:var(--faint);letter-spacing:.04em}
     <button class="proj reveal" data-proj="neon">
       <div class="tagrow">DSP · TEAM PROJECT</div>
       <h3>Cortex-A9 NEON SIMD DSP</h3>
-      <div class="what">A bare-metal DSP suite comparing plain C against NEON SIMD-accelerated signal processing on a DE1-SoC.</div>
-      <div class="pills"><span class="pill">NEON SIMD</span><span class="pill">Cortex-A9</span><span class="pill">FIR · FFT</span><span class="pill">bare-metal C</span></div>
+      <div class="what">A bare-metal DSP suite benchmarking plain C against NEON SIMD on a DE1-SoC — I wrote the scalar C FIR and median filters.</div>
+      <div class="pills"><span class="pill">bare-metal C</span><span class="pill">Cortex-A9</span><span class="pill">FIR · median</span><span class="pill">benchmarking</span></div>
       <span class="more-link">Read details &rarr;</span>
     </button>
     <button class="proj reveal" data-proj="dma">
@@ -274,7 +276,7 @@ footer .mono{font-size:12px;color:var(--faint);letter-spacing:.04em}
   <div class="sec-head reveal"><span class="sec-addr">0x04</span><h2>Also on GitHub</h2><span class="sec-rule"></span></div>
   <div class="more">
     <div class="more-card reveal"><h4><a href="https://github.com/Sanjukta23/stm32f4466xx_advanced_peripherals" target="_blank" rel="noopener">Advanced STM32 Peripherals</a></h4><p>STM32F446 bring-up with HAL — CAN, timers, PWM and input capture, RTC alarms and low-power modes: the peripherals real products lean on.</p><a class="rl" href="https://github.com/Sanjukta23/stm32f4466xx_advanced_peripherals" target="_blank" rel="noopener">&#8599; stm32f4466xx_advanced_peripherals</a></div>
-    <div class="more-card reveal"><h4><a href="https://github.com/Sanjukta23/RTOS" target="_blank" rel="noopener">FreeRTOS on Cortex-M4</a></h4><p>FreeRTOS on the STM32F446 — task scheduling, queues, binary and counting semaphores, traced live over UART with SEGGER SystemView.</p><a class="rl" href="https://github.com/Sanjukta23/RTOS" target="_blank" rel="noopener">&#8599; RTOS</a></div>
+    <div class="more-card reveal"><h4><a href="https://github.com/Sanjukta23/RTOS" target="_blank" rel="noopener">FreeRTOS on Cortex-M4</a></h4><p>FreeRTOS on the STM32F446 — task scheduling, queues and semaphores traced with SEGGER SystemView, plus a Kalman-filtered MPU6050 IMU driving timer PWM.</p><a class="rl" href="https://github.com/Sanjukta23/RTOS" target="_blank" rel="noopener">&#8599; RTOS</a></div>
     <div class="more-card reveal"><h4><a href="https://github.com/Sanjukta23/STM32nucleo_basics" target="_blank" rel="noopener">STM32 Fundamentals</a></h4><p>Hands-on microcontroller groundwork — GPIO, button and keypad input, LED control, interrupts, stack usage and bitwise work.</p><a class="rl" href="https://github.com/Sanjukta23/STM32nucleo_basics" target="_blank" rel="noopener">&#8599; STM32nucleo_basics</a></div>
     <div class="more-card reveal"><h4><a href="https://github.com/Sanjukta23/Verilog_basics_projects" target="_blank" rel="noopener">Verilog Foundations</a></h4><p>Introductory Verilog RTL — combinational and sequential logic, finite state machines and testbench-driven simulation.</p><a class="rl" href="https://github.com/Sanjukta23/Verilog_basics_projects" target="_blank" rel="noopener">&#8599; Verilog_basics_projects</a></div>
   </div>
@@ -285,10 +287,12 @@ footer .mono{font-size:12px;color:var(--faint);letter-spacing:.04em}
   <div class="sec-head reveal"><span class="sec-addr">0x05</span><h2>Experience &amp; education</h2><span class="sec-rule"></span></div>
   <div class="exp-grid">
     <div class="reveal"><div class="tl">
-      <div class="tl-item"><div class="role">Engineer Tomorrow Scheme</div><div class="org">Parker Hannifin, UK</div><div class="date">FEB 2026 – APR 2026</div><div class="desc">Selected onto a competitive industry scheme; designed a conceptual filtration system in CAD applying design and optimisation principles, and supported peers through technical problem-solving.</div></div>
-      <div class="tl-item"><div class="role">Engineering Intern</div><div class="org">Neyveli Lignite Corporation (NLC) India Ltd.</div><div class="date">JUN 2024</div><div class="desc">Placed on a 210 MW+ thermal generation site; studied turbine control, substation automation and SCADA fault-protection alongside senior engineers.</div></div>
+      <div class="tl-item"><div class="role">Automotive Cybersecurity Engineer (V2X R&amp;D)</div><div class="org">Secure Elements, UK · remote</div><div class="date">DEC 2026 – PRESENT</div><div class="desc">Researching V2X (V2V, V2I) communication security against the ETSI ITS, IEEE 1609.2 and 3GPP C-V2X standards; setting up NS-3 and SUMO simulations of V2X networks and attack scenarios; working on PKI, certificates and cryptographic protocols, including post-quantum cryptography.</div></div>
+      <div class="tl-item"><div class="role">Consulting Project</div><div class="org">DAP Technologies Co., Ltd · via University of Leeds</div><div class="date">AUG 2026 – SEP 2026</div><div class="desc">Worked directly with the client as the team's ideas lead (Belbin Plant) to recommend an API-first integration layer for their aviation and eVTOL supply-chain platform; shaped the system architecture and presented the final pitch.</div></div>
+      <div class="tl-item"><div class="role">Engineer Tomorrow Scheme</div><div class="org">Parker Hannifin, UK</div><div class="date">FEB 2026 – APR 2026</div><div class="desc">Selected onto a competitive industry scheme; designed a conceptual filtration system in CAD applying design and optimisation principles, and mentored students through technical problem-solving.</div></div>
+      <div class="tl-item"><div class="role">Engineering Intern</div><div class="org">Neyveli Lignite Corporation (NLC), India</div><div class="date">JUN 2024</div><div class="desc">Placed on a 210 MW+ thermal generation site; studied turbine control, substation automation and SCADA fault-protection alongside senior engineers.</div></div>
       <div class="tl-item"><div class="role">Implant Trainee (Electrical)</div><div class="org">Tamil Nadu Transmission Corporation (TANTRANSCO)</div><div class="date">JUN 2023 · APPRENTICESHIP</div><div class="desc">Substation apprenticeship — routine inspection and fault resolution on electrical equipment, support for maintenance and upgrade work, and compliance logging at a live transmission site.</div></div>
-      <div class="tl-item"><div class="role">Embedded / IoT Intern</div><div class="org">Verzeo</div><div class="date">OCT 2022 – NOV 2022</div><div class="desc">Developed Arduino and ESP32 IoT prototypes with cloud integration for remote monitoring and data visualisation, validating reliable data transmission across each build.</div></div>
+      <div class="tl-item"><div class="role">Embedded / IoT Intern</div><div class="org">Verzeo, India</div><div class="date">OCT 2022 – NOV 2022</div><div class="desc">Developed Arduino and ESP32 IoT prototypes with cloud integration for remote monitoring and data visualisation, validating reliable data transmission across each build.</div></div>
     </div></div>
     <div class="reveal"><div class="tl">
       <div class="tl-item"><div class="role">MSc Embedded Systems Engineering</div><div class="org">University of Leeds, UK</div><div class="date">SEP 2025 – SEP 2026</div><div class="desc">Distinction (74%). Dissertation: LoRa broken-power-line detection network.</div></div>
@@ -302,7 +306,7 @@ footer .mono{font-size:12px;color:var(--faint);letter-spacing:.04em}
   <div class="ach">
     <div class="ach-item star reveal"><span class="m">&#9670;</span><div><strong>Top 20 of 800 teams</strong> — NESIA National Engineering Innovation Challenge.</div></div>
     <div class="ach-item reveal"><span class="m">&#9657;</span><div><strong>Outstanding Poster Presentation</strong> — International Leadership Summit, Leeds. <strong>1st &amp; 2nd Prize</strong> in consecutive years — College Project Expo (Thiran).</div></div>
-    <div class="ach-item reveal"><span class="m">&#9657;</span><div><strong>Event Head, EEE Association</strong> — organised three public events for 500+ attendees. Associate Student Member, IEEE Women in Engineering; Volunteer, National Service Scheme.</div></div>
+    <div class="ach-item reveal"><span class="m">&#9657;</span><div><strong>Event Head, EEE Association</strong> — organised and led three public events for 500+ attendees. Associate Student Member, IEEE Women in Engineering; Volunteer, National Service Scheme.</div></div>
     <div class="ach-item reveal"><span class="m">&#9657;</span><div><strong>Part-time work alongside full-time MSc</strong> — University of Leeds conferences &amp; catering, First Direct Arena and Primark, while studying full-time.</div></div>
   </div>
 </div></section>
@@ -324,12 +328,12 @@ footer .mono{font-size:12px;color:var(--faint);letter-spacing:.04em}
 <section class="contact" id="contact"><div class="wrap"><div class="reveal">
   <div class="sec-addr mono" style="margin-bottom:14px">0x08 · CONTACT</div>
   <h2>Let's build something at the register level.</h2>
-  <p>Open to graduate embedded, firmware and FPGA roles across the UK. No sponsorship required.</p>
+  <p>Open to embedded firmware and embedded / automotive security roles across the UK. No sponsorship required.</p>
   <div class="contact-links">
     <a class="btn primary" href="mailto:sanjuktaa23@gmail.com">sanjuktaa23@gmail.com</a>
     <a class="btn" href="https://linkedin.com/in/sanjukta23" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn" href="https://github.com/Sanjukta23" target="_blank" rel="noopener">GitHub</a>
-    <a class="btn" href="Sanjukta_Venkatachalam_CV.pdf" target="_blank">CV (PDF)</a>
+    <a class="btn" href="Sanjukta_Aparna_Venkatachalam.pdf" target="_blank">CV (PDF)</a>
   </div>
 </div></div></section>
 <footer><div class="wrap"><span class="mono">Sanjukta Aparna Venkatachalam · Leeds, UK · built from the datasheet up</span></div></footer>
@@ -367,8 +371,8 @@ var DATA={
     pills:["Verilog RTL","Intel Cyclone V","FSM","binary-to-BCD","seven-segment","ModelSim"],url:"https://github.com/Sanjukta23/fpga-pretrade-risk-filter",repo:"fpga-pretrade-risk-filter"},
   neon:{tag:"DSP · TEAM PROJECT · Cortex-A9 · bare-metal C",title:"Cortex-A9 NEON SIMD DSP",
     body:["This project explores how much speed you can win by hand-vectorising DSP on an ARM Cortex-A9 with NEON SIMD, running bare-metal on a DE1-SoC with no operating system underneath. The suite covers audio and software-defined-radio FIR filtering, FFT, Kalman filtering of accelerometer data, and image median filtering — each written twice, once in scalar C and once with NEON intrinsics, so the two can be benchmarked for correctness and speed.",
-      "My contribution was the SDR FIR path, where NEON gave a clean 5\u00D7 speed-up over scalar, and the profiling of a median-filter case that actually ran slower than scalar at 0.75\u00D7. I traced that regression to branch divergence and non-contiguous memory access — a useful reminder that SIMD only pays off when the data access pattern cooperates."],
-    pills:["NEON SIMD","Cortex-A9","FIR","FFT","Kalman","profiling"],url:"https://github.com/Sanjukta23/Cyclone-V-barremetal-DSP-Library",repo:"Cyclone-V-barremetal-DSP-Library"},
+      "My contribution was the scalar C side: the software-defined-radio FIR filter and the image median filter, which served as the baselines the team's NEON versions were measured against. The FIR comparison showed a clean 5\u00D7 NEON speed-up, while the median filter actually ran slower at 0.75\u00D7 — traced to branch divergence and non-contiguous memory access, a useful reminder that SIMD only pays off when the data access pattern cooperates."],
+    pills:["bare-metal C","Cortex-A9","FIR","median filter","NEON SIMD (team)","benchmarking"],url:"https://github.com/Sanjukta23/Cyclone-V-barremetal-DSP-Library",repo:"Cyclone-V-barremetal-DSP-Library"},
   dma:{tag:"FIRMWARE · DMA · STM32F446 · register-level + HAL",title:"STM32 DMA — Memory & Peripheral Transfers",
     body:["DMA is what lets a microcontroller move blocks of data — memory to memory, or between peripherals and memory — without the CPU shepherding every byte, which is what keeps real-time firmware responsive under load. This project works through the STM32F446's DMA controller from both sides: the register level and ST's HAL.",
       "It covers memory-to-memory (SRAM to SRAM), peripheral paths such as ADC-to-SRAM and UART transfers, and the stream, channel and interrupt plumbing that makes them fire correctly. Building each path bare-metal and with HAL side by side makes the abstraction visible — you can see exactly what the library configures underneath."],
